@@ -1,0 +1,317 @@
+set_global_assignment -name FAMILY "MAX 10"
+set_global_assignment -name DEVICE 10M04SAE144C8G
+set_global_assignment -name TOP_LEVEL_ENTITY snes_tst_passthrough
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name MIN_CORE_JUNCTION_TEMP 0
+set_global_assignment -name MAX_CORE_JUNCTION_TEMP 85
+set_global_assignment -name ENABLE_OCT_DONE OFF
+set_global_assignment -name ENABLE_CONFIGURATION_PINS OFF
+set_global_assignment -name ENABLE_BOOT_SEL_PIN OFF
+set_global_assignment -name USE_CONFIGURATION_DEVICE OFF
+set_global_assignment -name CRC_ERROR_OPEN_DRAIN OFF
+set_global_assignment -name INTERNAL_FLASH_UPDATE_MODE "SINGLE IMAGE WITH ERAM"
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS_WEAK_PULLUP "AS INPUT TRI-STATED"
+set_global_assignment -name VERILOG_FILE ../rtl/passthrough/snes_tst_passthrough.v
+set_global_assignment -name VERILOG_FILE ../rtl/passthrough/pt_monitor.v
+set_global_assignment -name QIP_FILE ../ip/pll.qip
+set_global_assignment -name SDC_FILE snes_tst_passthrough.sdc
+set_location_assignment PIN_64 -to VBLANK
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to VBLANK
+set_location_assignment PIN_60 -to HBLANK
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to HBLANK
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to AMPFILT
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to BDIG[9]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to BDIG[8]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to BDIG[7]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to BDIG[6]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to BDIG[5]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to BDIG[4]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to BDIG[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to BDIG[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to BDIG[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to BLANKDAC
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to CIC[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to CIC[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to CIC[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to CIC[0]
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to CONTC
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to CONTL
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to CSYNCDAC
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to CSYNCI
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to CSYNCO
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to DACCLK
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to DATA[7]
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to DATA[6]
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to DATA[5]
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to DATA[4]
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to DATA[3]
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to DATA[2]
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to DATA[1]
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to DATA[0]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to GDIG[9]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to GDIG[8]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to GDIG[7]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to GDIG[6]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to GDIG[5]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to GDIG[4]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to GDIG[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to GDIG[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to GDIG[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to LED[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to LED[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to MCLKO
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to MCLKOSC
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to MCLKSYS
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to MD7PAT
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to OVER1
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to OVERPAT
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to PADDRESS[7]
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to PADDRESS[6]
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to PADDRESS[5]
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to PADDRESS[4]
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to PADDRESS[3]
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to PADDRESS[2]
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to PADDRESS[1]
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to PADDRESS[0]
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to PARD
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to PAWR
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RDIG[9]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RDIG[8]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RDIG[7]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RDIG[6]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RDIG[5]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RDIG[4]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RDIG[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RDIG[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RDIG[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to REGION
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to REGPSEL
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to RESETI
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RESETO
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RGBSEL
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SUBCAR
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to TST15
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to TST_B[4]
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to TST_B[3]
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to TST_B[2]
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to TST_B[1]
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to TST_B[0]
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to TST_G[4]
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to TST_G[3]
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to TST_G[2]
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to TST_G[1]
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to TST_G[0]
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to TST_R[4]
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to TST_R[3]
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to TST_R[2]
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to TST_R[1]
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to TST_R[0]
+set_location_assignment PIN_96 -to PAWR
+set_location_assignment PIN_93 -to PARD
+set_location_assignment PIN_6 -to AMPFILT
+set_location_assignment PIN_13 -to BDIG[9]
+set_location_assignment PIN_14 -to BDIG[8]
+set_location_assignment PIN_15 -to BDIG[7]
+set_location_assignment PIN_17 -to BDIG[6]
+set_location_assignment PIN_21 -to BDIG[5]
+set_location_assignment PIN_22 -to BDIG[4]
+set_location_assignment PIN_24 -to BDIG[3]
+set_location_assignment PIN_25 -to BDIG[2]
+set_location_assignment PIN_26 -to BDIG[1]
+set_location_assignment PIN_30 -to BLANKDAC
+set_location_assignment PIN_56 -to CIC[3]
+set_location_assignment PIN_55 -to CIC[2]
+set_location_assignment PIN_54 -to CIC[1]
+set_location_assignment PIN_52 -to CIC[0]
+set_location_assignment PIN_50 -to CONTC
+set_location_assignment PIN_129 -to CONTD
+set_location_assignment PIN_47 -to CONTL
+set_location_assignment PIN_27 -to CSYNCDAC
+set_location_assignment PIN_100 -to CSYNCI
+set_location_assignment PIN_106 -to CSYNCO
+set_location_assignment PIN_138 -to DACCLK
+set_location_assignment PIN_92 -to DATA[7]
+set_location_assignment PIN_91 -to DATA[6]
+set_location_assignment PIN_90 -to DATA[5]
+set_location_assignment PIN_89 -to DATA[4]
+set_location_assignment PIN_87 -to DATA[3]
+set_location_assignment PIN_86 -to DATA[2]
+set_location_assignment PIN_85 -to DATA[1]
+set_location_assignment PIN_84 -to DATA[0]
+set_location_assignment PIN_32 -to GDIG[9]
+set_location_assignment PIN_33 -to GDIG[8]
+set_location_assignment PIN_38 -to GDIG[7]
+set_location_assignment PIN_39 -to GDIG[6]
+set_location_assignment PIN_41 -to GDIG[5]
+set_location_assignment PIN_43 -to GDIG[4]
+set_location_assignment PIN_44 -to GDIG[3]
+set_location_assignment PIN_45 -to GDIG[2]
+set_location_assignment PIN_46 -to GDIG[1]
+set_location_assignment PIN_126 -to LED[3]
+set_location_assignment PIN_70 -to LED[2]
+set_location_assignment PIN_69 -to LED[1]
+set_location_assignment PIN_88 -to MCLKO
+set_location_assignment PIN_29 -to MCLKOSC
+set_location_assignment PIN_28 -to MCLKSYS
+set_location_assignment PIN_58 -to MD7PAT
+set_location_assignment PIN_57 -to OVER1
+set_location_assignment PIN_61 -to OVERPAT
+set_location_assignment PIN_81 -to PADDRESS[7]
+set_location_assignment PIN_80 -to PADDRESS[6]
+set_location_assignment PIN_79 -to PADDRESS[5]
+set_location_assignment PIN_78 -to PADDRESS[4]
+set_location_assignment PIN_77 -to PADDRESS[3]
+set_location_assignment PIN_76 -to PADDRESS[2]
+set_location_assignment PIN_75 -to PADDRESS[1]
+set_location_assignment PIN_74 -to PADDRESS[0]
+set_location_assignment PIN_110 -to RDIG[9]
+set_location_assignment PIN_111 -to RDIG[8]
+set_location_assignment PIN_112 -to RDIG[7]
+set_location_assignment PIN_113 -to RDIG[6]
+set_location_assignment PIN_114 -to RDIG[5]
+set_location_assignment PIN_118 -to RDIG[4]
+set_location_assignment PIN_119 -to RDIG[3]
+set_location_assignment PIN_120 -to RDIG[2]
+set_location_assignment PIN_121 -to RDIG[1]
+set_location_assignment PIN_66 -to REGION
+set_location_assignment PIN_102 -to REGPSEL
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to LED[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to LED
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to REGPAT
+set_location_assignment PIN_105 -to SUBCAR
+set_location_assignment PIN_99 -to REGPAT
+set_location_assignment PIN_59 -to RESETI
+set_location_assignment PIN_65 -to RESETO
+set_location_assignment PIN_101 -to RGBSEL
+set_location_assignment PIN_12 -to TST15
+set_location_assignment PIN_11 -to TST_R[0]
+set_location_assignment PIN_10 -to TST_R[1]
+set_location_assignment PIN_8 -to TST_R[2]
+set_location_assignment PIN_7 -to TST_R[3]
+set_location_assignment PIN_141 -to TST_R[4]
+set_location_assignment PIN_140 -to TST_G[0]
+set_location_assignment PIN_135 -to TST_G[1]
+set_location_assignment PIN_134 -to TST_G[2]
+set_location_assignment PIN_132 -to TST_G[3]
+set_location_assignment PIN_131 -to TST_G[4]
+set_location_assignment PIN_130 -to TST_B[0]
+set_location_assignment PIN_127 -to TST_B[1]
+set_location_assignment PIN_122 -to TST_B[2]
+set_location_assignment PIN_123 -to TST_B[3]
+set_location_assignment PIN_124 -to TST_B[4]
+set_location_assignment PIN_136 -to PPURESET
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to PPURESET
+set_location_assignment PIN_98 -to FIELD
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FIELD
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to CONTDOUT
+set_location_assignment PIN_48 -to CONTDOUT
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to AMPFILT
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to BDIG[9]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to BDIG[8]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to BDIG[7]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to BDIG[6]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to BDIG[5]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to BDIG[4]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to BDIG[3]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to BDIG[2]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to BDIG[1]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to BDIG
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to BLANKDAC
+set_instance_assignment -name CURRENT_STRENGTH_NEW 8MA -to MCLKO
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to MCLKOSC
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to MCLKSYS
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to MD7PAT
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to OVER1
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to OVERPAT
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to PPURESET
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to RDIG[9]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to RDIG[8]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to RDIG[7]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to RDIG[6]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to RDIG[5]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to RDIG[4]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to RDIG[3]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to RDIG[2]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to RDIG[1]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to REGION
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to REGPAT
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to REGPSEL
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to RESETI
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to RESETO
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to RGBSEL
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to SUBCAR
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to CSYNCDAC
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to CSYNCI
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to CSYNCO
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to DACCLK
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to FIELD
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to GDIG[9]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to GDIG[8]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to GDIG[7]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to GDIG[6]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to GDIG[5]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to GDIG[4]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to GDIG[3]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to GDIG[2]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to GDIG[1]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 8MA -to LED[3]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 8MA -to LED[2]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 8MA -to LED[1]
+set_instance_assignment -name SLEW_RATE 2 -to AMPFILT
+set_instance_assignment -name SLEW_RATE 2 -to BDIG[9]
+set_instance_assignment -name SLEW_RATE 2 -to BDIG[8]
+set_instance_assignment -name SLEW_RATE 2 -to BDIG[7]
+set_instance_assignment -name SLEW_RATE 2 -to BDIG[6]
+set_instance_assignment -name SLEW_RATE 2 -to BDIG[5]
+set_instance_assignment -name SLEW_RATE 2 -to BDIG[4]
+set_instance_assignment -name SLEW_RATE 2 -to BDIG[3]
+set_instance_assignment -name SLEW_RATE 2 -to BDIG[2]
+set_instance_assignment -name SLEW_RATE 2 -to BDIG[1]
+set_instance_assignment -name SLEW_RATE 2 -to BLANKDAC
+set_instance_assignment -name SLEW_RATE 2 -to CIC[3]
+set_instance_assignment -name SLEW_RATE 2 -to CIC[2]
+set_instance_assignment -name SLEW_RATE 2 -to CIC[1]
+set_instance_assignment -name SLEW_RATE 2 -to CIC[0]
+set_instance_assignment -name SLEW_RATE 2 -to CONTDOUT
+set_instance_assignment -name SLEW_RATE 2 -to CSYNCDAC
+set_instance_assignment -name SLEW_RATE 2 -to CSYNCO
+set_instance_assignment -name SLEW_RATE 2 -to DACCLK
+set_instance_assignment -name SLEW_RATE 2 -to GDIG[9]
+set_instance_assignment -name SLEW_RATE 2 -to GDIG[8]
+set_instance_assignment -name SLEW_RATE 2 -to GDIG[7]
+set_instance_assignment -name SLEW_RATE 2 -to GDIG[6]
+set_instance_assignment -name SLEW_RATE 2 -to GDIG[5]
+set_instance_assignment -name SLEW_RATE 2 -to GDIG[4]
+set_instance_assignment -name SLEW_RATE 2 -to GDIG[3]
+set_instance_assignment -name SLEW_RATE 2 -to GDIG[2]
+set_instance_assignment -name SLEW_RATE 2 -to GDIG[1]
+set_instance_assignment -name SLEW_RATE 2 -to LED[3]
+set_instance_assignment -name SLEW_RATE 2 -to LED[2]
+set_instance_assignment -name SLEW_RATE 2 -to LED[1]
+set_instance_assignment -name SLEW_RATE 2 -to MCLKO
+set_instance_assignment -name SLEW_RATE 2 -to MD7PAT
+set_instance_assignment -name SLEW_RATE 2 -to OVERPAT
+set_instance_assignment -name SLEW_RATE 2 -to PPURESET
+set_instance_assignment -name SLEW_RATE 2 -to RDIG[9]
+set_instance_assignment -name SLEW_RATE 2 -to RDIG[8]
+set_instance_assignment -name SLEW_RATE 2 -to RDIG[7]
+set_instance_assignment -name SLEW_RATE 2 -to RDIG[6]
+set_instance_assignment -name SLEW_RATE 2 -to RDIG[5]
+set_instance_assignment -name SLEW_RATE 2 -to RDIG[4]
+set_instance_assignment -name SLEW_RATE 2 -to RDIG[3]
+set_instance_assignment -name SLEW_RATE 2 -to RDIG[2]
+set_instance_assignment -name SLEW_RATE 2 -to RDIG[1]
+set_instance_assignment -name SLEW_RATE 2 -to REGION
+set_instance_assignment -name SLEW_RATE 2 -to REGPAT
+set_instance_assignment -name SLEW_RATE 2 -to REGPSEL
+set_instance_assignment -name SLEW_RATE 2 -to RESETO
+set_instance_assignment -name SLEW_RATE 2 -to RGBSEL
+set_instance_assignment -name SLEW_RATE 2 -to TST15
+set_instance_assignment -name IO_STANDARD "3.3 V SCHMITT TRIGGER" -to CONTD
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to CICDIR[0]
+set_location_assignment PIN_62 -to CICDIR[0]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to CICDIR[0]
+set_location_assignment PIN_97 -to CICDIR[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to CICDIR[1]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to CICDIR[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to CICDIR
